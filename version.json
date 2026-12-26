@@ -1,0 +1,6 @@
+{
+  "version": "1.0.1",
+  "exe_url": "https://github.com/moonlight-582hz/kartplus/releases/download/v1.0.1/KartPlus.exe",
+  "sha256": "a17506f1b06ccde6da9632b27b9b6d6e0aa35ef0b468f48eea81a97ad0ca93c8",
+  "notes": "رفع مشکل دریافت اولین کارت (آماده‌نشدن فونت هنگام اسکرین‌شات)"
+}
